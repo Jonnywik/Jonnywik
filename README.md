@@ -64,7 +64,7 @@ Metro Manila transit-planning prototype. Fares and routes are demo fixtures, not
 | --- | --- | --- |
 | 293 | 244 | 16 |
 
-Real GitHub GraphQL snapshot · window Dec 28, 2025 – Dec 30, 2026 · refreshed automatically.
+Real GitHub GraphQL snapshot · window Dec 28, 2025 – Dec 31, 2026 · refreshed automatically.
 
 <!-- CONTRIBUTION_SNAPSHOT:END -->
 
